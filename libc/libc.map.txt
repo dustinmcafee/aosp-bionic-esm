@@ -309,6 +309,9 @@ LIBC {
     epoll_ctl;
     epoll_pwait; # introduced=21
     epoll_wait;
+    esm_ctl;
+    esm_register;
+    esm_wait;
     erand48;
     err;
     error; # introduced=23

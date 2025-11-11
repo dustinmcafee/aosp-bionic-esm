@@ -403,8 +403,12 @@
 #define __NR_process_madvise 440
 #define __NR_epoll_pwait2 441
 #define __NR_mount_setattr 442
+#define __NR_esm_register 443
+#define __NR_esm_wait 444
+#define __NR_esm_ctl 445
+#define __NR_is_in_esm_wait 446
 #undef __NR_syscalls
-#define __NR_syscalls 443
+#define __NR_syscalls 447
 #if __BITS_PER_LONG == 64 && !defined(__SYSCALL_COMPAT)
 #define __NR_fcntl __NR3264_fcntl
 #define __NR_statfs __NR3264_statfs

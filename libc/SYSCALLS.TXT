@@ -363,3 +363,9 @@ ssize_t getrandom(void*, size_t, unsigned) all
 int __pidfd_open:pidfd_open(pid_t, unsigned int) all
 int __pidfd_getfd:pidfd_getfd(int, int, unsigned int) all
 int pidfd_send_signal(int, int, siginfo_t*, unsigned int) all
+
+# <sys/esm.h> - Event Stream Model
+int esm_register(int, unsigned long) arm,arm64
+int esm_wait(struct esm_event*, size_t, int) arm,arm64
+int esm_ctl(int, unsigned long) arm,arm64
+int is_in_esm_wait(pid_t) arm,arm64
