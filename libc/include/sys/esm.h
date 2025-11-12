@@ -116,6 +116,18 @@ int esm_wait(struct esm_event* __buffer, size_t __count, int __timeout_ms);
  */
 int esm_ctl(int __cmd, unsigned long __arg);
 
+/**
+ * is_in_esm_wait - Check if a thread is blocked in esm_wait()
+ *
+ * @tid: Thread ID to check
+ *
+ * Returns: 1 if thread is in esm_wait(), 0 if not, -1 on error (errno set)
+ *
+ * This function allows checking if a specific thread is currently blocked
+ * waiting for ESM events. Useful for debugging and monitoring.
+ */
+int is_in_esm_wait(pid_t __tid);
+
 __END_DECLS
 
 #endif /* _SYS_ESM_H_ */

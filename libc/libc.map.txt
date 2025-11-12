@@ -312,6 +312,7 @@ LIBC {
     esm_ctl;
     esm_register;
     esm_wait;
+    is_in_esm_wait;
     erand48;
     err;
     error; # introduced=23
